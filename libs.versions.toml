@@ -4,7 +4,7 @@ accompanistSystemuicontroller = "0.36.0"
 androidDesugarJdkLibs = "2.1.5"
 # AGP and tools should be updated together
 androidGradlePlugin = "9.1.1"
-androidTools = "31.13.2"
+androidTools = "32.1.1"
 androidxActivity = "1.12.2"
 androidxAppCompat = "1.7.1"
 androidxBrowser = "1.9.0"
@@ -56,11 +56,13 @@ hilt = "2.59.2"
 hiltExt = "1.3.0"
 jacoco = "0.8.12"
 junit4 = "4.13.2"
-kotlin = "2.3.10"
+kermit = "2.1.0"
+kotlin = "2.4.20"
 kotlinxCoroutines = "1.10.2"
 kotlinxDatetime = "0.7.1"
 kotlinxSerializationJson = "1.10.0"
 ksp = "2.3.2"
+ktlint = "1.4.0"
 logbackAndroid = "3.0.0"
 moduleGraph = "2.9.0"
 okhttp = "5.3.2"
@@ -75,6 +77,7 @@ room = "2.8.4"
 slf4jApi = "2.0.17"
 sqlite = "2.6.2"
 secrets = "2.0.1"
+spotless = "8.3.0"
 truth = "1.4.5"
 turbine = "1.2.1"
 ktor = "3.4.0"
@@ -83,10 +86,10 @@ logback = "1.5.32"
 springBoot = "4.0.3"
 koin = "4.1.1"
 koinAnnotations = "2.3.1"
-napier = "2.7.1"
 paletteKtx = "1.0.0"
 skie = "0.10.10"
-mmkvKotlin = "1.3.1"
+mmkv = "2.5.0"
+mokoResources = "0.27.1"
 openidAuth = "0.11.1"
 vanniktechMaven = "0.36.0"
 nav3Core = "1.0.1"
@@ -131,6 +134,7 @@ androidx-core-splashscreen = { group = "androidx.core", name = "core-splashscree
 androidx-dataStore = { group = "androidx.datastore", name = "datastore", version.ref = "androidxDataStore" }
 androidx-dataStore-core = { group = "androidx.datastore", name = "datastore-core", version.ref = "androidxDataStore" }
 androidx-hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "androidxHiltNavigationCompose" }
+androidx-hilt-lifecycle-viewModelCompose = { module = "androidx.hilt:hilt-lifecycle-viewmodel-compose", version.ref = "hiltExt" }
 androidx-lifecycle-runtimeCompose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "androidxLifecycle" }
 androidx-lifecycle-runtimeTesting = { group = "androidx.lifecycle", name = "lifecycle-runtime-testing", version.ref = "androidxLifecycle" }
 androidx-lifecycle-viewModelCompose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "androidxLifecycle" }
@@ -156,7 +160,13 @@ androidx-work-testing = { group = "androidx.work", name = "work-testing", versio
 destinations-bottom-sheet = { module = "io.github.raamcosta.compose-destinations:bottom-sheet", version.ref = "destinationsVersion" }
 destinations-core = { module = "io.github.raamcosta.compose-destinations:core", version.ref = "destinationsVersion" }
 destinations-ksp = { module = "io.github.raamcosta.compose-destinations:ksp", version.ref = "destinationsVersion" }
+kermit = { module = "co.touchlab:kermit", version.ref = "kermit" }
+kermit-io = { module = "co.touchlab:kermit-io", version.ref = "kermit" }
 ktor-client-core = { group = "io.ktor", name = "ktor-client-core", version.ref = "ktor" }
+ktor-client-js = { module = "io.ktor:ktor-client-js", version.ref = "ktor" }
+ktor-client-mock = { module = "io.ktor:ktor-client-mock", version.ref = "ktor" }
+okio = { module = "com.squareup.okio:okio", version = "3.17.0" }
+kotlinx-io-core = { module = "org.jetbrains.kotlinx:kotlinx-io-core", version = "0.9.1" }
 ktor-client-json = { group = "io.ktor", name = "ktor-client-json", version.ref = "ktor" }
 ktor-client-logging = { group = "io.ktor", name = "ktor-client-logging", version.ref = "ktor" }
 ktor-client-android = { group = "io.ktor", name = "ktor-client-android", version.ref = "ktor" }
@@ -176,10 +186,9 @@ slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4jApi" }
 spring-boot-starter = { module = "org.springframework.boot:spring-boot-starter", version.ref = "springBoot" }
 spring-boot-starter-web = { module = "org.springframework.boot:spring-boot-starter-web", version.ref = "springBoot" }
 spring-boot-starter-test = { module = "org.springframework.boot:spring-boot-starter-test", version.ref = "springBoot" }
-mmkv-kotlin = { module = "com.ctrip.flight.mmkv:mmkv-kotlin", version.ref = "mmkvKotlin" }
+mmkv-kmp = { module = "com.tencent:mmkv-kmp", version.ref = "mmkv" }
+moko-resources = { module = "dev.icerock.moko:resources", version.ref = "mokoResources" }
 
-napier-logger = { module = "io.github.aakira:napier", version.ref = "napier" }
-napier-loggger-android = { module = "io.github.aakira:napier-android", version.ref = "napier" }
 coil-kt = { group = "io.coil-kt", name = "coil", version.ref = "coil" }
 coil-kt-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil" }
 coil-kt-svg = { group = "io.coil-kt", name = "coil-svg", version.ref = "coil" }
@@ -211,6 +220,8 @@ koin-androidx-compose = { group = "io.insert-koin", name = "koin-androidx-compos
 koin-ksp = { module = "io.insert-koin:koin-ksp-compiler", version.ref = "koinAnnotations" }
 koin-test = { group = "io.insert-koin", name = "koin-test", version.ref = "koin" }
 javax-inject = { module = "javax.inject:javax.inject", version = "1" }
+junit = { module = "junit:junit", version.ref = "junit4" }
+kotlin-metadata = { module = "org.jetbrains.kotlin:kotlin-metadata-jvm", version.ref = "kotlin" }
 kotlin-stdlib = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib-jdk8", version.ref = "kotlin" }
 kotlin-test = { group = "org.jetbrains.kotlin", name = "kotlin-test", version.ref = "kotlin" }
 kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
@@ -251,7 +262,7 @@ apache-xmlbeans = { module = "org.apache.xmlbeans:xmlbeans", version = "5.3.0" }
 apache-commons-collections4 = { module = "org.apache.commons:commons-collections4", version = "4.5.0" }
 calendar = { module = "com.kizitonwose.calendar:compose", version = "2.8.0" }
 # Dependencies of the included build-logic
-android-gradlePlugin = { group = "com.android.tools.build", name = "gradle", version.ref = "androidGradlePlugin" }
+android-gradlePlugin = { group = "com.android.tools.build", name = "gradle-api", version.ref = "androidGradlePlugin" }
 android-tools-common = { group = "com.android.tools", name = "common", version.ref = "androidTools" }
 compose-gradlePlugin = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlin" }
 firebase-crashlytics-gradlePlugin = { group = "com.google.firebase", name = "firebase-crashlytics-gradle", version.ref = "firebaseCrashlyticsPlugin" }
@@ -259,6 +270,7 @@ firebase-performance-gradlePlugin = { group = "com.google.firebase", name = "per
 kotlin-gradlePlugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
 ksp-gradlePlugin = { group = "com.google.devtools.ksp", name = "com.google.devtools.ksp.gradle.plugin", version.ref = "ksp" }
 room-gradlePlugin = { group = "androidx.room", name = "room-gradle-plugin", version.ref = "room" }
+spotless-gradlePlugin = { module = "com.diffplug.spotless:spotless-plugin-gradle", version.ref = "spotless" }
 openapi-generator-gradlePlugin = { group = "org.openapitools", name = "openapi-generator-gradle-plugin", version.ref = "openapi" }
 androidx-palette-ktx = { group = "androidx.palette", name = "palette-ktx", version.ref = "paletteKtx" }
 vanniktech-maven-publish-gradlePlugin = { group = "com.vanniktech", name = "gradle-maven-publish-plugin", version.ref = "vanniktechMaven" }
@@ -281,10 +293,12 @@ kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 module-graph = { id = "com.jraska.module.graph.assertion", version.ref = "moduleGraph" }
+moko-resources = { id = "dev.icerock.mobile.multiplatform-resources", version.ref = "mokoResources" }
 protobuf = { id = "com.google.protobuf", version.ref = "protobufPlugin" }
 roborazzi = { id = "io.github.takahirom.roborazzi", version.ref = "roborazzi" }
 room = { id = "androidx.room", version.ref = "room" }
 secrets = { id = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin", version.ref = "secrets" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 openapi-generator = { id = "org.openapi.generator", version.ref = "openapi" }
 spring-boot = { id = "org.springframework.boot", version.ref = "springBoot" }
 skie = { id = "co.touchlab.skie", version.ref = "skie" }
@@ -299,6 +313,8 @@ seraphim-android-application-firebase = { id = "seraphim.android.application.fir
 seraphim-android-application-flavors = { id = "seraphim.android.application.flavors" }
 seraphim-android-application-jacoco = { id = "seraphim.android.application.jacoco" }
 seraphim-android-feature = { id = "seraphim.android.feature" }
+seraphim-android-feature-api = { id = "seraphim.android.feature.api" }
+seraphim-android-feature-impl = { id = "seraphim.android.feature.impl" }
 seraphim-android-library = { id = "seraphim.android.library" }
 seraphim-android-library-compose = { id = "seraphim.android.library.compose" }
 seraphim-android-library-jacoco = { id = "seraphim.android.library.jacoco" }
@@ -310,4 +326,5 @@ seraphim-koin = { id = "seraphim.koin" }
 seraphim-jvm-library = { id = "seraphim.jvm.library" }
 seraphim-kotlin-multiplatform-library = { id = "seraphim.kotlin.multiplatform.library" }
 seraphim-openapi-generator = { id = "seraphim.openapi.generator" }
+seraphim-root = { id = "seraphim.root" }
 seraphim-spring-boot = { id = "seraphim.spring.boot" }
